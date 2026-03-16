@@ -1,0 +1,6 @@
+remove this line and enter products id per line
+
+222
+333
+1241
+122
